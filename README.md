@@ -1,5 +1,15 @@
 # task-tracker
 
+task-tracker is a project used to track and manage your tasks.
+
+## Installation
+
+**Clone the repository:**
+
+   ```bash
+   git clone https://github.com/oikurasodachi30/task-tracker.git
+   cd task-tracker
+
 ## Usage
 
 Run the application using the `java` command followed by your intended action.
