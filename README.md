@@ -9,6 +9,7 @@ task-tracker is a project used to track and manage your tasks.
    ```bash
    git clone https://github.com/oikurasodachi30/task-tracker.git
    cd task-tracker
+   ```
 
 ## Usage
 
